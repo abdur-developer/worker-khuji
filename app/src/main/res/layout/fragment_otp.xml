@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragment.first.OTPFragment">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="10dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="20dp">
+            <androidx.cardview.widget.CardView
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                app:cardCornerRadius="80dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginVertical="10dp"
+                app:cardBackgroundColor="@color/white">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@mipmap/ic_launcher"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                style="@style/text_style_2"
+                android:text="আমরা আপনার মোবাইল নম্বরে একটি ছয় ডিজিটের যাচাইকরণ কোড প্রেরণ করেছি"
+                android:gravity="center"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    style="@style/text_style_2"
+                    android:textColor="@color/text_color_1"
+                    android:text="+8801709409266"/>
+            </LinearLayout>
+            <com.abdurrahman.khuji.pin.PinView
+                android:id="@+id/firstPinView"
+                style="@style/PinWidget.PinView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:cursorVisible="true"
+                android:inputType="number"
+                android:itemBackground="@color/bg_color_2"
+                android:padding="10dp"
+                android:textColor="@color/text_color_1"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cursorColor="@color/text_color_2"
+                app:cursorWidth="2dp"
+                app:hideLineWhenFilled="true"
+                app:itemCount="6"
+                app:itemHeight="48dp"
+                app:itemRadius="4dp"
+                app:itemSpacing="10dp"
+                app:itemWidth="48dp"
+                app:lineColor="@color/text_color_2"
+                app:lineWidth="2dp"
+                app:viewType="rectangle"
+                android:layout_gravity="center_horizontal"/>
+            <TextView
+                android:id="@+id/tv_timer"
+                style="@style/text_style_2"
+                android:text="00 : 00"
+                android:gravity="center"
+                android:textSize="60sp"
+                android:textColor="@color/text_color_1"/>
+            <TextView
+                android:id="@+id/tv_resend_otp"
+                style="@style/text_style_3"
+                android:text="আবার কোড পাঠান"
+                android:textColor="@color/red"
+                android:gravity="end"
+                android:visibility="gone"
+                android:layout_marginHorizontal="30dp"/>
+            <TextView
+                android:id="@+id/tv_verify"
+                style="@style/button_style"
+                android:text="যাচাই করুন"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+
+</ScrollView>

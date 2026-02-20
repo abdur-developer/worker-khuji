@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Khuji</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="enter_your_phone_number" translatable="false">আপনার মোবাইল নম্বর লিখুন</string>
+    <string name="you_wil_received_a_6_digit_code_to_verify_your_mobile_number">আপনার মোবাইল নম্বর যাচাই করার জন্য আপনি করার জন্য আপনি একটি ৬ সংখ্যার কোড পাবেন</string>
+    <!--    <string name="by_registering_my_mobail_number_i_hereby_agree_and_accept_the_terms_of_use_privacy_policy_of_the_app">By registering my mobail number, I hereby agree and accept the <a href='www.facebook.com'>Terms of use</a> &amp; <a href='www.facebook.com'>Privacy Policy</a> of the App</string>-->
+    <string name="by_registering_my_mobail_number_i_hereby_agree_and_accept_the_terms_of_use_privacy_policy_of_the_app">আমার মোবাইল নম্বর নিবন্ধন করার মাধ্যমে, আমি এতদ্বারা অ্যাপটির <a href='www.facebook.com'>ব্যবহারের শর্তাবলী</a> এবং <a href='www.facebook.com'>গোপনীয়তা নীতিতে</a> সম্মত এবং স্বীকার করছি</string>
+    <string name="request_otp">ওটিপি পাঠান</string>
+    <string name="title_activity_pin_view">PinView</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum" translatable="false">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+    <string name="for_what_purpose_are_you_opening_the_account">আপনি কোন উদ্দেশ্যে অ্যাকাউন্ট খুলছেন?</string>
+    <string name="you_can_change_selected_item_leter_from_your_settiong_tab">"আপনি আপনার সেটিং ট্যাব থেকে নির্বাচিত আইটেম পরিবর্তন করতে পারবেন? "</string>
+    <string name="want_to_do_work">কাজ <b>করতে</b> চাই</string>
+    <string name="want_to_work">কাজ <b>করাতে</b> চাই</string>
+    <string name="num_hint">01XXXXXXXXX</string>
+    <string name="hourly_service">ঘণ্টাভিত্তিক \nসেবা</string>
+    <string name="monthly_service">মাসিক \nসেবা</string>
+    <string name="daily_service">দৈনিক \nসেবা</string>
+    <string name="leober_service_now">এখনি কর্মী সেবা নিন</string>
+    <string name="hi">হাই,</string>
+    <string name="which_service_need_your">আপনার কোন সেবা টি প্রয়োজন</string>
+</resources>
